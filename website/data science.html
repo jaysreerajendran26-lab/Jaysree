@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        nav {
+            background-color: #6610f2;
+            color: rgb(255, 255, 255);
+            display: flex;
+            height: 60px;
+            width: 100%;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            padding-left: 5%;
+            padding-right: 5%;
+            font-family: sans-serif;
+            font-style: normal;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .box {
+            box-sizing: border-box;
+        }
+
+        .adjust {
+            display: flex;
+            justify-content: space-between;
+            font-size: small;
+            width: 50%;
+        }
+
+        a {
+            color: rgb(241, 241, 241);
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        body {
+            background-image: url(https://www.yesgermany.com/wp-content/uploads/2024/07/bg-1-300x224.png);
+            background-size: 100% 100%;
+            width: 40%;
+            height: 800px;
+        }
+
+        .circle1 {
+            background-color: #005caa;
+            width: 150px;
+            height: 150px;
+            border-radius: 100%;
+            position: absolute;
+            left: 15%;
+            top: 20%;
+            animation-name: circle1;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+
+        .circle2 {
+            background-color: #6f42c1;
+            width: 40px;
+            height: 40px;
+            border-radius: 100%;
+            position: absolute;
+            left: 65%;
+            top: 20%;
+            animation-name: circle2;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+
+        .circle3 {
+            border: 25px solid #0dcaf0;
+            width: 100px;
+            height: 100px;
+            border-radius: 100px;
+            position: absolute;
+            top: 575px;
+            margin-left: 46%;
+            animation-name: circle3;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+        }
+
+        .orange {
+            background-image: url(https://altalya.com/images/slider-1-scratch.png);
+            width: 566px;
+            height: 526px;
+            margin-left: 800px;
+            margin-top: 200px;
+        }
+
+        .girl {
+            margin-left: 800px;
+            position: absolute;
+            top: 15%;
+        }
+
+        .text1 {
+            position: absolute;
+            top: 250px;
+            left: 280px;
+        }
+
+        .ooo {
+            font-family: Reey;
+            color: orange;
+        }
+
+        .text1 h1 {
+            font-size: 50px;
+            color: azure;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .text1 p {
+            margin-top: 10%;
+            font-size: 35px;
+            color: rgb(81, 87, 92);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .button {
+            display: flex;
+            background-color: #005caa;
+            width: 360px;
+            height: 55px;
+            position: absolute;
+            left: 280px;
+            top: 580px;
+            border-radius: 25px;
+            align-items: center;
+            justify-content: center;
+            animation-name: button;
+            animation-iteration-count: infinite;
+            transition-timing-function: ease;
+        }
+
+        .button h1 {
+            font-size: 16px;
+            color: azure;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        @keyframes circle1 {
+            50% {
+                transform: translate(50px, -30px);
+            }
+        }
+
+        @keyframes circle2 {
+            50% {
+                transform: translate(20px, 80px);
+            }
+        }
+
+        @keyframes circle3 {
+            50% {
+                transform: rotateX(360deg);
+            }
+
+            60% {
+                transform: rotateY(360deg);
+            }
+        }
+
+        .button:hover {
+            background-color: black;
+        }
+
+        @keyframes button {
+            50% {
+                transition: ease-in-out;
+                background-color: black;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <nav>
+            <div class="adjust">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Testmonials</a>
+                <a href="">Courses</a>
+                <a href="">Contact</a>
+            </div>
+        </nav>
+    </div>
+    <div class="circle1"></div>
+    <div class="circle2"></div>
+    <div class="circle3"></div>
+    <div class="img">
+        <div class="orange"></div>
+        <div class="girl">
+            <img src="https://altalya.com/images/main-slider/image-1.png" width="600px" height="600px" alt="">
+        </div>
+    </div>
+    <div class="text1">
+        <div class="start">
+            <h1>Start <span class="ooo">Now!</span> <br> Master in AI & Data Science</h1>
+            <p>Get the training you need to succeed <br>
+                in the tech industry</p>
+        </div>
+    </div>
+    <div class="button">
+        <h1>LEARN IN-DEMAND IT COURSES</h1>
+    </div>
+</body>
+
+</html>
